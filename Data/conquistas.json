@@ -1,0 +1,56 @@
+[
+  {
+    "Id": "primeiro_pomodoro",
+    "Nome": "Primeiro Passo",
+    "Descricao": "Complete seu primeiro pomodoro",
+    "PomodorosNecessarios": 1,
+    "PontosBonus": 50,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  },
+  {
+    "Id": "cinco_pomodoros",
+    "Nome": "Iniciante",
+    "Descricao": "Complete 5 pomodoros",
+    "PomodorosNecessarios": 5,
+    "PontosBonus": 80,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  },
+  {
+    "Id": "dez_pomodoros",
+    "Nome": "Produtivo",
+    "Descricao": "Complete 10 pomodoros",
+    "PomodorosNecessarios": 10,
+    "PontosBonus": 100,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  },
+  {
+    "Id": "vinte_pomodoros",
+    "Nome": "Dedicado",
+    "Descricao": "Complete 20 pomodoros",
+    "PomodorosNecessarios": 20,
+    "PontosBonus": 150,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  },
+  {
+    "Id": "cinquenta_pomodoros",
+    "Nome": "Focado",
+    "Descricao": "Complete 50 pomodoros",
+    "PomodorosNecessarios": 50,
+    "PontosBonus": 300,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  },
+  {
+    "Id": "cem_pomodoros",
+    "Nome": "Centuri\u00E3o",
+    "Descricao": "Complete 100 pomodoros",
+    "PomodorosNecessarios": 100,
+    "PontosBonus": 500,
+    "Desbloqueada": false,
+    "DataDesbloqueio": null
+  }
+]

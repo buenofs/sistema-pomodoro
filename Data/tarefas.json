@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "Estudar POO",
+    "Descricao": "Revisar conceitos de Programa\u00E7\u00E3o Orientada a Objetos",
+    "DataCriacao": "2025-12-03T09:00:00",
+    "DataConclusao": null,
+    "Concluida": false,
+    "PomodorosEstimados": 4,
+    "PomodorosGastos": 0
+  },
+  {
+    "Id": 2,
+    "Titulo": "Fazer exerc\u00EDcios",
+    "Descricao": "Completar lista de exerc\u00EDcios da disciplina",
+    "DataCriacao": "2025-12-03T10:00:00",
+    "DataConclusao": "2025-12-03T14:00:00",
+    "Concluida": true,
+    "PomodorosEstimados": 3,
+    "PomodorosGastos": 3
+  }
+]
